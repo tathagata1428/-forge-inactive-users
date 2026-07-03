@@ -1,0 +1,34 @@
+modules:
+  function:
+    - key: resolver
+      handler: resolvers/index.handler
+
+  jira:adminPage:
+    - key: inactive-users-page
+      resource: main
+      resolver:
+        function: resolver
+      render: native
+      title: Roberto's Private Assassin
+      route: inactive-users
+
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+
+permissions:
+  scopes:
+    - read:jira-user
+    - read:jira-work
+    - manage:jira-configuration
+    - search:confluence
+    - storage:app
+  external:
+    fetch:
+      backend:
+        - address: https://api.atlassian.com
+
+app:
+  id: ari:cloud:ecosystem::app/496d4532-6490-4dc3-92b1-6110d7504169
+  runtime:
+    name: nodejs22.x

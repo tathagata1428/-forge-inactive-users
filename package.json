@@ -1,0 +1,26 @@
+{
+  "name": "forge-inactive-users",
+  "version": "1.0.0",
+  "description": "Atlassian Forge app to identify and disable inactive users (inactive > 1 month)",
+  "main": "src/resolvers/index.js",
+  "scripts": {
+    "build": "forge build",
+    "deploy": "forge deploy",
+    "tunnel": "forge tunnel"
+  },
+  "dependencies": {
+    "@forge/api": "^4.0.0",
+    "@forge/react": "^10.0.0",
+    "@forge/resolver": "^2.0.0",
+    "react": "^18.3.1"
+  },
+  "overrides": {
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@forge/cli": "^10.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
